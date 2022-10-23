@@ -34,6 +34,8 @@ https://github.com/riscv-collab/riscv-gnu-toolchain/issues/800
 
 https://github.com/haiku/buildtools/commit/9c6e71079b46ad5433165feaa2001450f2017b56
 
+https://gitlab.indel.ch/thirdparty/crosstool-ng/blob/c8b355ea925cfea1f6ff00e2edef4f0afa0f76a7/patches/gcc/linaro-4.8-2015.06/1000-libtool-leave-framework-alone.patch
+
 ```
 XTRA]    Building final gcc compiler
 [ERROR]    clang: error: unsupported option '-print-multi-os-directory'
