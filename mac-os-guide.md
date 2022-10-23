@@ -47,3 +47,19 @@ XTRA]    Building final gcc compiler
 [ERROR]    make[1]: *** [all] Error 2
 
 ```
+
+```
+
+[ALL  ]    mv -f .deps/libcc1plugin.Tpo .deps/libcc1plugin.Plo
+[ALL  ]    /opt/homebrew/opt/bash/bin/bash ./libtool --tag=CXX   --mode=link aarch64-build_apple-darwin21.6.0-g++ -W -Wall  -fvisibility=hidden -O2 -g -pipe -I/Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/buildtools/include -Qunused-arguments -fno-common -fbracket-depth=512 -module -export-symbols /Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/src/gcc/libcc1/libcc1plugin.sym  '-L/Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/buildtools/lib' -Xcompiler '-framework' 'CoreFoundation' -o libcc1plugin.la -rpath /Volumes/build/sdks/sdk2-lwip213-test/xtensa-lx106-elf/lib/gcc/xtensa-lx106-elf/7.4.0/plugin libcc1plugin.lo callbacks.lo connection.lo marshall.lo   -Wc,../libiberty/pic/libiberty.a 
+[ALL  ]    libtool: link: sed -e 's,^,_,' < /Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/src/gcc/libcc1/libcc1plugin.sym > .libs/libcc1plugin-symbols.expsym
+[ALL  ]    libtool: link: aarch64-build_apple-darwin21.6.0-g++ -Wl,-flat_namespace -Wl,-undefined -Wl,suppress -o .libs/libcc1plugin.0.so -bundle  .libs/libcc1plugin.o .libs/callbacks.o .libs/connection.o .libs/marshall.o   -L/Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/buildtools/lib  -framework ../libiberty/pic/libiberty.a   -Wl,-exported_symbols_list,.libs/libcc1plugin-symbols.expsym
+[ALL  ]    ld: framework not found ../libiberty/pic/libiberty.a
+[ERROR]    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+[ALL  ]    4 warnings generated.
+[ERROR]    make[4]: *** [libcc1plugin.la] Error 1
+[ERROR]    make[4]: *** Waiting for unfinished jobs....
+[ALL  ]    mv -f .deps/libcp1.Tpo .deps/libcp1.Plo
+[ALL  ]    checking for suffix of object files... o
+[ALL  ]    checking whether we are
+```
