@@ -27,6 +27,23 @@ Catalina: https://github.com/matthewmascord/esp-open-sdk/commit/feb71c170025f711
 [ERROR]  
 ```
 
+
 host hooks
 
 https://github.com/riscv-collab/riscv-gnu-toolchain/issues/800
+
+https://github.com/haiku/buildtools/commit/9c6e71079b46ad5433165feaa2001450f2017b56
+
+```
+XTRA]    Building final gcc compiler
+[ERROR]    clang: error: unsupported option '-print-multi-os-directory'
+[ERROR]    clang: error: no input files
+[ERROR]    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+[ERROR]    make[4]: *** [libcc1plugin.la] Error 1
+[ERROR]    make[4]: *** Waiting for unfinished jobs....
+[ERROR]    make[3]: *** [all] Error 2
+[ERROR]    make[2]: *** [all-libcc1] Error 2
+[ERROR]    make[2]: *** Waiting for unfinished jobs....
+[ERROR]    make[1]: *** [all] Error 2
+
+```
