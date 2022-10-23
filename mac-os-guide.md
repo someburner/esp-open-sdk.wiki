@@ -12,3 +12,17 @@ monterey: https://github.com/matthewmascord/esp-open-sdk/commit/a621afdc16ceace0
 https://github.com/matthewmascord/esp-open-sdk/blob/a621afdc16ceace08a5220486cf22b4101630d93/README.md
 
 Catalina: https://github.com/matthewmascord/esp-open-sdk/commit/feb71c170025f71173d71dcbb46b629b593d2ef4
+
+```
+[ALL  ]    22 warnings generated.
+[ALL  ]    aarch64-build_apple-darwin21.6.0-g++   -g -I/Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/buildtools/include   -Qunused-arguments -fno-common -fbracket-depth=512   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE  -fno-strict-aliasing -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -DGENERATOR_FILE -fno-PIE -L/Volumes/build/sdks/sdk2-lwip213-test/crosstool-ng/.build/xtensa-lx106-elf/buildtools/lib   -framework CoreFoundation -no-pie -o build/gencondmd 	    build/gencondmd.o ../build-aarch64-build_apple-darwin21.6.0/libiberty/libiberty.a
+[ALL  ]    ld: warning: -no_pie is deprecated when targeting new OS versions
+[ALL  ]    ld: warning: -no_pie ignored for arm64
+[ALL  ]    Undefined symbols for architecture arm64:
+[ALL  ]      "_reload_completed", referenced from:
+[ALL  ]          ___cxx_global_var_init in gencondmd.o
+[ALL  ]    ld: symbol(s) not found for architecture arm64
+[ERROR]    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+[ERROR]    make[1]: *** [build/gencondmd] Error 1
+[ERROR]  
+```
