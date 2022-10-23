@@ -3,6 +3,8 @@
 TODO.
 
 ## Refs
+[gcc patch?
+](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=92061#c5)
 
 https://github.com/jcmvbkbc/crosstool-NG/commit/f7b1ece00f2488530140923c7529ee7399b46573
 
