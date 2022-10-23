@@ -26,3 +26,7 @@ Catalina: https://github.com/matthewmascord/esp-open-sdk/commit/feb71c170025f711
 [ERROR]    make[1]: *** [build/gencondmd] Error 1
 [ERROR]  
 ```
+
+host hooks
+
+https://github.com/riscv-collab/riscv-gnu-toolchain/issues/800
